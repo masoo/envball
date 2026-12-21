@@ -2,8 +2,8 @@
 
 ## Supported Versions
 
-envball is pre-1.0. Security fixes are made on `main` and shipped in the next
-release. Older releases do not receive backported fixes.
+Only the latest release is supported. Security fixes are made on `main` and
+shipped in the next release. Older releases do not receive backported fixes.
 
 ## Reporting a Vulnerability
 
