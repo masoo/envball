@@ -123,6 +123,8 @@ For details:
 - [docs/threat-model.md](docs/threat-model.md) — defended threats, residual risks, comparisons
 - [docs/init-mode.md](docs/init-mode.md) — PID 1 detection, supervisor behavior, Docker integration
 
+To report a vulnerability, follow [SECURITY.md](SECURITY.md). Please do not open a public issue.
+
 ## Development
 
 Common tasks (via [Task](https://taskfile.dev)):

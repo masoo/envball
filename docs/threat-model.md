@@ -345,5 +345,5 @@ that an envball release was built from public source.
 ## Reporting Vulnerabilities
 
 If you discover a security issue, please follow the responsible
-disclosure process in `SECURITY.md` (to be added). Do not open public
+disclosure process in [SECURITY.md](../SECURITY.md). Do not open public
 issues for suspected vulnerabilities.
